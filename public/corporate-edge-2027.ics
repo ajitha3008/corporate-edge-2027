@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Toastmasters District 86//Corporate Edge 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:corporate-edge-2027-20270126@district86-toastmasters
+DTSTAMP:20261209T001055Z
+SEQUENCE:3
+DTSTART:20270126T170000Z
+DTEND:20270126T183000Z
+SUMMARY:Corporate Edge 2027
+LOCATION:Online via Zoom
+DESCRIPTION:District 86 Toastmasters Corporate Event. By invitation only.\n
+ Featured speaker: Radhi Spear. Program overview: Carl Naus\, DTM.\n
+ Host: Chris Moses. Registration details and the full agenda will follow.
+END:VEVENT
+END:VCALENDAR
